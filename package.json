@@ -1,0 +1,10 @@
+{
+  "name": "mini-columnar-engine",
+  "private": true,
+  "type": "module",
+  "description": "Mini columnar engine: parallel filter + aggregate, split batches, bitmap/dense selections",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "demo": "node src/main.ts"
+  }
+}
